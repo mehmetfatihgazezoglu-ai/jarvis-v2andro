@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">J.A.R.V.I.S.</string>
+    <string name="accessibility_service_label">J.A.R.V.I.S. Ekran Kontrol Servisi</string>
+    <string name="accessibility_service_description">J.A.R.V.I.S. asistanının ekrandaki etkileşimli öğeleri okuması ve verdiğiniz görevleri otonom olarak dokunarak yürütmesi için gereklidir.</string>
+</resources>

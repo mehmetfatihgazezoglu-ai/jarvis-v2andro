@@ -1,0 +1,3 @@
+-keep class com.jarvis.agent.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
